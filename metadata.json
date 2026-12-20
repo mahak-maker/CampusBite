@@ -1,0 +1,6 @@
+{
+  "name": "CampusBite – Food Waste Redistribution",
+  "description": "Campus food waste management and redistribution platform connecting canteens, hostels, NGOs, administrators, and student volunteers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
